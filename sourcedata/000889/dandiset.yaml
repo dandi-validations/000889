@@ -1,0 +1,45 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:EmbargoedAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Anderson, Lindsay (2024) Thermal Plaid Replay Experiments - steep gradients
+  (Version draft) [Data set]. DANDI archive. https://dandiarchive.org/dandiset/000889/draft
+contributor:
+- awardNumber: 5 R01 NS 123887-03
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- affiliation: []
+  includeInCitation: true
+  name: Anderson, Lindsay
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+dateCreated: '2024-02-06T17:42:29.218911+00:00'
+description: Larval zebrafish experiencing the replay of another fish that navigated
+  a virtual thermal plaid created by an infrared stimulus laser in a preheated experimental
+  chamber
+ethicsApproval: []
+id: DANDI:000889/draft
+identifier: DANDI:000889
+keywords: []
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000889/versions/draft/assets/
+name: Thermal Plaid Replay Experiments - steep gradients
+protocol: []
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000889/draft
+version: draft
+wasGeneratedBy: []
